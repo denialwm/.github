@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/denialwm/.github/main/profile/assets/denial-dark.svg">
-    <img alt="Denial" src="https://raw.githubusercontent.com/denialwm/.github/main/profile/assets/denial.svg" width="520">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/denialwm/.github/main/profile/assets/denial-lockup-dark.svg">
+    <img alt="Denial" src="https://raw.githubusercontent.com/denialwm/.github/main/profile/assets/denial-lockup.svg" width="440">
   </picture>
 </p>
 
