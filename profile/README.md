@@ -196,3 +196,6 @@ We also keep the forks the stack is built on:
 [gpui](https://github.com/denialwm/gpui) and
 [gpui-touch](https://github.com/denialwm/gpui-touch), the toolkit for the apps;
 and [teto](https://github.com/denialwm/teto), Droidloom's ARM64 translator.
+
+<p align="center"><sub>Denial™ and the Denial logo are trademarks of Doctor Logix.
+<a href="https://github.com/denialwm/denial/blob/main/TRADEMARKS.md">Trademark policy</a></sub></p>
