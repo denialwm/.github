@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Origin does not have to dictate purpose.</strong></p>
+<p align="center"><strong>Limits are a hint. We didn't take it.</strong></p>
 
 <p align="center">
   <a href="https://denialwm.org">Website</a> ·
