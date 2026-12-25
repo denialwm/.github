@@ -111,7 +111,7 @@ everything else.
 ## Phones: Perpetua and Phonewave
 
 [linux-perpetua](https://github.com/denialwm/linux-perpetua) is mainline Linux
-7.3 for phones and tablets that ship with an Android bootloader. The stock
+7.4 for phones and tablets that ship with an Android bootloader. The stock
 bootloader stays as it is and loads our kernel, which swaps in its own device
 tree at boot. Flash the stock boot image back and Android returns.
 
@@ -158,7 +158,7 @@ sent a pull request: the OnePlus 15, OnePlus 9 and OnePlus Pad 3, the Pixel 5a
 and Pixel 6, the Zenfone 9, the Galaxy Tab S7 FE, the Moto G42, the Edge 40 Pro
 and the Nothing Phone (2).
 How a device goes in is in Perpetua's
-[CONTRIBUTING.md](https://github.com/denialwm/linux-perpetua/blob/perpetua/v7.3/.github/CONTRIBUTING.md).
+[CONTRIBUTING.md](https://github.com/denialwm/linux-perpetua/blob/perpetua/v7.4/.github/CONTRIBUTING.md).
 
 ## Apps, games and plugins
 
